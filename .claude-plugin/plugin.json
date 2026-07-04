@@ -1,0 +1,25 @@
+{
+  "name": "chatbakers-skills",
+  "skills": [
+    "./skills/geo/geo-content-optimization",
+    "./skills/geo/geo-offsite-authority",
+    "./skills/geo/geo-programmatic-pages",
+    "./skills/geo/geo-zero-click-recovery",
+    "./skills/mcp/setup-chatbakers-mcp",
+    "./skills/mcp/visibility-audit",
+    "./skills/mcp/competitor-benchmark",
+    "./skills/mcp/citation-analysis",
+    "./skills/mcp/offsite-opportunity-finder",
+    "./skills/mcp/content-gap-finder",
+    "./skills/mcp/content-brief-generator",
+    "./skills/mcp/geo-action-plan",
+    "./skills/mcp/prompt-discovery",
+    "./skills/mcp/prompt-hygiene",
+    "./skills/mcp/topic-organization",
+    "./skills/mcp/sentiment-check",
+    "./skills/mcp/weekly-geo-report",
+    "./skills/platform/platform-onboarding",
+    "./skills/platform/platform-prompt-strategy",
+    "./skills/platform/platform-dashboard-guide"
+  ]
+}
